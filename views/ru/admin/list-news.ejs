@@ -194,9 +194,7 @@
                                 <button type="submit" class="news-delete" data-id="<%= news._id %>">Удалить</button>
                             </div>
                             <% if (news.mainContent.mainSummary) { %>
-                                <form action="/viewNews/<%= news._id %>" method="POST">
-                                    <button class="read-more">Читать полностью</button>
-                                </form>
+                                <a class="read-more" href="/read-news/<%= news._id %>" target="_blank">Читать полностью</a>
                             <% } %>
                         </div>
                     </div>
